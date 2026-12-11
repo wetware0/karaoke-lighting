@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "sourceRoots": [
+    {
+      "mode": "music",
+      "path": "C:\\KaraokeLightingExample\\Music"
+    },
+    {
+      "mode": "karaoke",
+      "path": "C:\\KaraokeLightingExample\\Karaoke"
+    }
+  ],
+  "showRoot": "C:\\KaraokeLightingExample\\Shows",
+  "output": {
+    "mode": "artNet",
+    "ftdiSerialNumber": "TEST123",
+    "artNetHost": "127.0.0.1",
+    "artNetUniverse": 0
+  },
+  "safety": {
+    "staleStateTimeoutMilliseconds": 2000,
+    "photoboothTimeoutSeconds": 60,
+    "blackoutShutdownMinutes": 20
+  }
+}

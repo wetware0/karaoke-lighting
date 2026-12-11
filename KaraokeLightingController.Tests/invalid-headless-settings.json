@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "sourceRoots": [],
+  "showRoot": "relative",
+  "output": {
+    "mode": "ftdi",
+    "ftdiSerialNumber": "",
+    "artNetHost": "",
+    "artNetUniverse": 0
+  },
+  "safety": {
+    "staleStateTimeoutMilliseconds": 10,
+    "photoboothTimeoutSeconds": 0,
+    "blackoutShutdownMinutes": 20
+  }
+}

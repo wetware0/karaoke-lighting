@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>KaraokeLightingController</AssemblyName>
+    <RootNamespace>KaraokeLightingController</RootNamespace>
+    <Version>0.3.17</Version>
+    <AssemblyVersion>0.3.17.0</AssemblyVersion>
+    <FileVersion>0.3.17.0</FileVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="NAudio" Version="2.3.0" />
+    <PackageReference Include="TagLibSharp" Version="2.3.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\KaraokeLighting.Core\KaraokeLighting.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="lighting-settings.example.json" TargetPath="lighting-settings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+  </ItemGroup>
+</Project>
